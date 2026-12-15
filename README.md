@@ -10,3 +10,9 @@ We are familiar with the incremental genre of games; it gets quite repetitive an
 - hello
 - hi
 - hi
+
+
+In Markdown on GitHub, you can render math symbols using dollar signs:
+- Inline math: $\phi = \frac{1 + \sqrt{5}}{2}$
+- Block math:
+$$\phi \approx 1.6180339887...$$

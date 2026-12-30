@@ -24,10 +24,13 @@ We are familiar with the incremental genre of games; it gets quite repetitive an
 - Simple text-based RPG mechanics that are based on turns between certain enemies. The user has 2 stats within combat: HP and SP. HP is spent when an enemy attacks, whilst SP is spent when attacking. The user starts out with their opening move, giving them options within the turn-based combat scenario to flee, use an itinerary of items within their inventory for certain stat boosts, or attack the enemy.
 
 ## Record Management
-Using application of the 4 operations of CRUD(Create, Read, Update, and Delete), you may create a save file in a menu that allows the creation of many. With one save file, you can load and play a save file, or read its statistics, with useful information that would give the player needed context. With examples such as player statistics, currency, and more. It can also allow the user to update a singular save file through checkpoints throughout the dungeon and delete one with confirmation.
+Using application of the 4 operations of CRUD(Create, Read, Update, and Delete), you may create a save file in a menu that allows the creation of many. With one save file, you can load and play a save file, or read its statistics, with useful information that would give the player the needed context. With examples such as player statistics, currency, and more. It can also allow the user to update a singular save file through checkpoints throughout the dungeon and delete one with confirmation.
 
 ## Data Structure
-Many variables are stored in the JSON File, (your save file). On the c 
+Many variables are stored in the JSON File, (your save file). Each of them serves its own purpose: to track and save the player's progress. They do not try to track any personal information, but rather what happened during one session. The variables store as followed :
+`test`
+
+
 
 
 
